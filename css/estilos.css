@@ -1,0 +1,37 @@
+body{
+
+    background:#eef2f7;
+
+}
+
+.navbar{
+
+    margin-bottom:20px;
+
+}
+
+.card{
+
+    border:none;
+
+    border-radius:15px;
+
+}
+
+.card-header{
+
+    font-weight:bold;
+
+}
+
+table{
+
+    margin-bottom:0;
+
+}
+
+footer{
+
+    font-size:14px;
+
+}
